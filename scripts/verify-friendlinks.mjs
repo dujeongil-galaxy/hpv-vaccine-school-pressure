@@ -8,9 +8,11 @@
  * 用法：node scripts/verify-friendlinks.mjs
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
-const CACHE = process.env.TFE_CACHE_DIR || 'D:/WorkBuddy-Cache/tmp';
+// 跨平台临时目录：优先 TFE_CACHE_DIR，否则用系统临时目录（CI/Windows/Linux 通用）
+const CACHE = process.env.TFE_CACHE_DIR || os.tmpdir();
 const FORBIDDEN = [/qpetlover\.cn/i, /QPetGamesWeb/i, /\bqpet\b/i];
 
 function walk(dir, out = []) {

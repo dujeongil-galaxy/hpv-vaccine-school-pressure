@@ -1,8 +1,10 @@
 /* 友链卡片网格校验 + 故障注入。用法：node scripts/verify-friend-cards.mjs（在仓库根目录运行） */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
-const CACHE = process.env.TFE_CACHE_DIR || 'D:/WorkBuddy-Cache/tmp';
+// 跨平台临时目录：优先 TFE_CACHE_DIR，否则用系统临时目录（CI/Windows/Linux 通用）
+const CACHE = process.env.TFE_CACHE_DIR || os.tmpdir();
 
 function htmlFiles(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
