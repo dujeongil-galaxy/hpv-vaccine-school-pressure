@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HPV疫苗施压报道页">
+  <rect width="64" height="64" rx="14" fill="#1f2a37"/>
+  <path d="M32 12c6 6 12 8 16 8v14c0 11-7 16-16 18-9-2-16-7-16-18V20c4 0 10-2 16-8z" fill="none" stroke="#e6edf3" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 33l6 6 11-12" fill="none" stroke="#d9534f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

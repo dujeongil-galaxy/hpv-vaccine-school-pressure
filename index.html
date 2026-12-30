@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="安徽池州贵池区一名初三女生的家长已经签署拒绝接种书，学校仍然反复找孩子谈话施压，并称不接种HPV疫苗将无法参与校内其他活动。家长签字拒绝之后，学校为何还逼孩子打HPV疫苗？孩子受惊吓回家哭泣，当地教体局定性为工作方法不当。" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>家长已签字拒绝，学校为何还逼初三女生打HPV疫苗</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f7f5;
+        --paper: #ffffff;
+        --ink: #171717;
+        --ink-soft: #3d3d3d;
+        --muted: #6f6f6f;
+        --line: #d9d9d6;
+        --line-strong: #171717;
+        --red: #c8102e;
+        --red-bg: #fdf0f2;
+        --card-bg: #fbfbfa;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #101010;
+          --paper: #181818;
+          --ink: #f2f0eb;
+          --ink-soft: #d8d5cf;
+          --muted: #a3a099;
+          --line: #333230;
+          --line-strong: #f2f0eb;
+          --red: #ff5a6e;
+          --red-bg: #2a1619;
+          --card-bg: #1e1e1e;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--paper);
+        min-height: 100vh;
+        padding: 0 clamp(20px, 6vw, 64px) 72px;
+      }
+      @media (min-width: 860px) {
+        .page { border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+      }
+
+      /* —— 报头 —— */
+      .masthead {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 22px 0 16px;
+        border-bottom: 3px double var(--line-strong);
+        font-size: 13px;
+        letter-spacing: .14em;
+        color: var(--muted);
+      }
+      .masthead .place { color: var(--ink); font-weight: 700; }
+      .masthead .place::before {
+        content: "";
+        display: inline-block;
+        width: 8px; height: 8px;
+        background: var(--red);
+        margin-right: 10px;
+        vertical-align: 1px;
+      }
+
+      /* —— 顶部示意横幅 —— */
+      .hero-banner { margin: 26px 0 0; }
+      .hero-banner .frame {
+        border: 1px solid var(--line-strong);
+        line-height: 0;
+        overflow: hidden;
+      }
+      .hero-banner svg { width: 100%; height: auto; display: block; }
+      .hero-banner text {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      }
+      .hero-banner .serif {
+        font-family: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+      }
+      .hero-banner figcaption {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding-top: 10px;
+        font-size: 13px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+      .hero-banner figcaption .tag {
+        flex: none;
+        color: var(--red);
+        font-weight: 700;
+        letter-spacing: .12em;
+      }
+
+      h1 {
+        font-family: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+        font-size: clamp(30px, 6.4vw, 46px);
+        line-height: 1.32;
+        font-weight: 900;
+        margin: 34px 0 0;
+        letter-spacing: .01em;
+        text-wrap: balance;
+      }
+      .standfirst {
+        margin: 24px 0 0;
+        padding: 18px 20px;
+        background: var(--red-bg);
+        border-top: 2px solid var(--red);
+        font-size: clamp(16px, 2.6vw, 18px);
+        line-height: 1.85;
+        color: var(--ink-soft);
+      }
+      .standfirst strong { color: var(--red); }
+
+      /* —— 关键事实卡片 —— */
+      .facts { margin-top: 34px; }
+      .facts-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        margin-bottom: 16px;
+      }
+      .facts-head h2 {
+        display: block;
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: .22em;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        white-space: nowrap;
+      }
+      .facts-head::after {
+        content: "";
+        flex: 1;
+        border-top: 1px solid var(--line-strong);
+        transform: translateY(-4px);
+      }
+      .fact-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      @media (min-width: 580px) {
+        .fact-grid { grid-template-columns: 1fr 1fr; }
+      }
+      .fact-card {
+        border: 1px solid var(--line);
+        background: var(--card-bg);
+        padding: 20px 20px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .fact-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .fact-label {
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .18em;
+        color: var(--muted);
+      }
+      .fact-label .no {
+        font-family: "Songti SC", "STSong", "SimSun", serif;
+        color: var(--red);
+        font-size: 17px;
+        letter-spacing: 0;
+        margin-right: 10px;
+      }
+      .fact-icon { color: var(--red); flex: none; line-height: 0; }
+      .fact-value {
+        font-family: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+        font-size: clamp(23px, 4.6vw, 28px);
+        font-weight: 900;
+        line-height: 1.4;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      .fact-value .red { color: var(--red); }
+      .fact-note {
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+
+      /* —— 章节 —— */
+      section { margin-top: 52px; }
+      section h2 {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        font-size: clamp(21px, 4vw, 25px);
+        font-weight: 800;
+        margin: 0 0 22px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      section h2 .no {
+        font-family: "Songti SC", "STSong", "SimSun", serif;
+        color: var(--red);
+        font-size: 1.15em;
+        line-height: 1;
+      }
+      p {
+        font-size: clamp(17px, 2.8vw, 18.5px);
+        line-height: 1.95;
+        color: var(--ink-soft);
+        margin: 0 0 1.15em;
+        text-align: justify;
+        text-justify: inter-ideograph;
+      }
+      p:last-child { margin-bottom: 0; }
+      .key { color: var(--red); font-weight: 800; }
+
+      /* 官方定性引文 */
+      .official {
+        margin: 0 0 1.4em;
+        padding: 6px 0 6px 20px;
+        border-left: 3px solid var(--line-strong);
+      }
+      .official p { margin: 0; }
+      .official .who {
+        font-size: 13px;
+        letter-spacing: .12em;
+        color: var(--muted);
+        margin-bottom: 8px;
+        text-align: left;
+      }
+      .official .quote {
+        font-family: "Songti SC", "STSong", "SimSun", serif;
+        font-size: clamp(20px, 4vw, 24px);
+        font-weight: 700;
+        color: var(--ink);
+        text-align: left;
+        line-height: 1.6;
+      }
+
+      /* 观点段落 */
+      .viewpoint p { position: relative; padding-left: 0; }
+      .viewpoint p + p { margin-top: 1.6em; }
+
+      /* —— 来源 —— */
+      footer {
+        margin-top: 64px;
+        padding-top: 20px;
+        border-top: 3px double var(--line-strong);
+        font-size: 14.5px;
+        line-height: 1.8;
+        color: var(--muted);
+      }
+      footer a {
+        color: var(--red);
+        text-decoration: none;
+        border-bottom: 1px solid currentColor;
+        padding: 6px 0;
+        word-break: break-all;
+      }
+      footer a:hover, footer a:focus-visible { opacity: .75; }
+      .endmark {
+        text-align: center;
+        color: var(--red);
+        font-size: 12px;
+        letter-spacing: .5em;
+        margin-top: 36px;
+        user-select: none;
+      }
+    </style>
+    <link rel="canonical" href="https://dujeongil-galaxy.github.io/hpv-vaccine-school-pressure/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="HPV疫苗施压报道页" />
+  <meta property="og:title" content="家长已签字拒绝，学校为何还逼初三女生打HPV疫苗" />
+  <meta property="og:description" content="安徽池州贵池区一名初三女生的家长已经签署拒绝接种书，学校仍然反复找孩子谈话施压，并称不接种HPV疫苗将无法参与校内其他活动。家长签字拒绝之后，学校为何还逼孩子打HPV疫苗？孩子受惊吓回家哭泣，当地教体局定性为工作方法不当。" />
+  <meta property="og:url" content="https://dujeongil-galaxy.github.io/hpv-vaccine-school-pressure/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="家长已签字拒绝，学校为何还逼初三女生打HPV疫苗" />
+  <meta name="twitter:description" content="安徽池州贵池区一名初三女生的家长已经签署拒绝接种书，学校仍然反复找孩子谈话施压，并称不接种HPV疫苗将无法参与校内其他活动。家长签字拒绝之后，学校为何还逼孩子打HPV疫苗？孩子受惊吓回家哭泣，当地教体局定性为工作方法不当。" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"NewsArticle","headline":"家长已签字拒绝，学校为何还逼初三女生打HPV疫苗","description":"安徽池州贵池区一名初三女生的家长已经签署拒绝接种书，学校仍然反复找孩子谈话施压，并称不接种HPV疫苗将无法参与校内其他活动。家长签字拒绝之后，学校为何还逼孩子打HPV疫苗？孩子受惊吓回家哭泣，当地教体局定性为工作方法不当。","url":"https://dujeongil-galaxy.github.io/hpv-vaccine-school-pressure/","inLanguage":"zh-CN","author":{"@type":"Organization","name":"dujeongil-galaxy","url":"https://github.com/dujeongil-galaxy/hpv-vaccine-school-pressure"},"publisher":{"@type":"Organization","name":"dujeongil-galaxy","url":"https://github.com/dujeongil-galaxy/hpv-vaccine-school-pressure"},"datePublished":"2026-12-30","dateModified":"2026-12-30"}
+  </script>
+</head>
+  <body>
+    <main class="page">
+      <div class="masthead">
+        <span class="place">安徽池州 · 贵池区</span>
+        <span>HPV疫苗</span>
+      </div>
+
+      <figure class="hero-banner">
+        <div class="frame">
+          <svg viewBox="0 0 1200 560" role="img" aria-label="示意插画：左侧是学校，中间是家长已签字的拒绝接种书，右侧一支HPV疫苗注射器指向这份文件，学校称不接种无法参与校内活动">
+            <defs>
+              <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+                <circle cx="3" cy="3" r="2.4" fill="#ffffff" opacity="0.14" />
+              </pattern>
+              <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#232b3a" />
+                <stop offset="0.55" stop-color="#171c26" />
+                <stop offset="1" stop-color="#2a1418" />
+              </linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f4f7fa" />
+                <stop offset="1" stop-color="#c9d4de" />
+              </linearGradient>
+            </defs>
+
+            <rect width="1200" height="560" fill="url(#sky)" />
+            <rect x="760" width="440" height="430" fill="url(#dots)" />
+            <circle cx="1025" cy="118" r="196" fill="#c8102e" opacity="0.92" />
+            <circle cx="1025" cy="118" r="232" fill="none" stroke="#c8102e" stroke-width="2" opacity="0.35" />
+            <circle cx="1025" cy="118" r="268" fill="none" stroke="#c8102e" stroke-width="1.5" opacity="0.18" />
+
+            <!-- 地面 -->
+            <rect y="430" width="1200" height="130" fill="#0e1118" />
+            <rect y="430" width="1200" height="3" fill="#3a4356" />
+            <polygon points="228,433 272,433 360,560 120,560" fill="#ffffff" opacity="0.05" />
+            <polygon points="520,433 710,433 800,560 430,560" fill="#ffffff" opacity="0.04" />
+
+            <!-- 学校 -->
+            <g>
+              <rect x="246" y="30" width="5" height="46" fill="#8b95a7" />
+              <polygon points="251,32 298,43 251,56" fill="#c8102e" />
+              <polygon points="196,118 250,72 304,118" fill="#0d1017" />
+              <rect x="212" y="114" width="76" height="132" fill="#2e3748" />
+              <circle cx="250" cy="158" r="25" fill="#f2ead8" />
+              <circle cx="250" cy="158" r="25" fill="none" stroke="#0d1017" stroke-width="4" />
+              <path d="M250 158 L250 142 M250 158 L262 164" stroke="#171717" stroke-width="4" stroke-linecap="round" />
+              <polygon points="52,246 250,178 448,246" fill="#0d1017" />
+              <rect x="76" y="242" width="348" height="188" fill="#252d3c" />
+              <rect x="76" y="242" width="348" height="10" fill="#39455c" />
+              <rect x="172" y="264" width="156" height="38" fill="#f2ead8" />
+              <text x="250" y="291" text-anchor="middle" font-size="24" font-weight="800" letter-spacing="14" fill="#171717">学校</text>
+              <g fill="#f2c14e">
+                <rect x="104" y="322" width="38" height="44" />
+                <rect x="164" y="322" width="38" height="44" opacity="0.35" />
+                <rect x="298" y="322" width="38" height="44" />
+                <rect x="358" y="322" width="38" height="44" opacity="0.35" />
+              </g>
+              <g stroke="#0d1017" stroke-width="3">
+                <path d="M123 322v44M104 344h38M183 322v44M164 344h38M317 322v44M298 344h38M377 322v44M358 344h38" />
+              </g>
+              <path d="M226 430v-58a24 24 0 0 1 48 0v58z" fill="#0d1017" />
+              <circle cx="264" cy="402" r="3.5" fill="#f2c14e" />
+              <!-- 围栏 -->
+              <g stroke="#4a556c" stroke-width="5" stroke-linecap="round">
+                <path d="M40 430v-44M78 430v-44M116 430v-44M384 430v-44M422 430v-44M460 430v-44" />
+                <path d="M28 398h100M372 398h100" />
+              </g>
+              <!-- 树影 -->
+              <g fill="#12161f">
+                <circle cx="52" cy="330" r="42" />
+                <circle cx="86" cy="356" r="32" />
+                <rect x="58" y="362" width="9" height="68" />
+              </g>
+            </g>
+
+            <!-- 施压箭头：学校 → 文件 -->
+            <g fill="none" stroke="#c8102e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M448 268 l26 22 l-26 22" />
+              <path d="M448 330 l26 22 l-26 22" opacity="0.55" />
+            </g>
+
+            <!-- 学校的话 -->
+            <g>
+              <polygon points="430,104 398,142 462,110" fill="#f6f1e3" />
+              <rect x="382" y="42" width="356" height="66" rx="10" fill="#f6f1e3" />
+              <text x="560" y="84" text-anchor="middle" font-size="27" font-weight="800" fill="#171717">不接种，无法参与校内活动</text>
+            </g>
+
+            <!-- 拒绝接种书 -->
+            <g transform="rotate(-4 613 305)">
+              <rect x="502" y="152" width="252" height="326" fill="#000000" opacity="0.38" />
+              <rect x="488" y="138" width="252" height="326" fill="#f6f1e3" />
+              <rect x="488" y="138" width="252" height="12" fill="#c8102e" />
+              <text class="serif" x="614" y="204" text-anchor="middle" font-size="37" font-weight="900" letter-spacing="4" fill="#171717">拒绝接种书</text>
+              <rect x="524" y="228" width="180" height="7" fill="#c9c2ae" />
+              <rect x="524" y="252" width="180" height="7" fill="#c9c2ae" />
+              <rect x="524" y="276" width="128" height="7" fill="#c9c2ae" />
+              <rect x="524" y="306" width="24" height="24" fill="none" stroke="#171717" stroke-width="3" />
+              <path d="M528 318 l7 8 l13 -17" fill="none" stroke="#c8102e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="560" y="326" font-size="21" font-weight="700" fill="#171717">家长不同意接种</text>
+              <text x="524" y="386" font-size="19" fill="#6f6a5c">家长签字</text>
+              <path d="M524 420 C548 398 560 432 582 410 C598 394 606 426 628 406 C642 394 650 414 668 404" fill="none" stroke="#171717" stroke-width="3.5" stroke-linecap="round" />
+              <rect x="520" y="428" width="160" height="3" fill="#171717" />
+              <g transform="rotate(-14 684 386)">
+                <circle cx="684" cy="386" r="45" fill="none" stroke="#c8102e" stroke-width="5" />
+                <circle cx="684" cy="386" r="36" fill="none" stroke="#c8102e" stroke-width="1.6" />
+                <text class="serif" x="684" y="403" text-anchor="middle" font-size="46" font-weight="900" fill="#c8102e">拒</text>
+              </g>
+            </g>
+
+            <!-- 注射器：针尖指向文件 -->
+            <g transform="translate(982 122) rotate(-38)">
+              <path d="M-252 0 L-338 0" stroke="#dfe7ee" stroke-width="5" stroke-linecap="round" />
+              <polygon points="-338,0 -322,-6 -322,6" fill="#dfe7ee" />
+              <rect x="-258" y="-16" width="26" height="32" fill="#8b95a7" />
+              <rect x="-232" y="-40" width="292" height="80" rx="8" fill="url(#glass)" />
+              <rect x="-232" y="-40" width="128" height="80" fill="#c8102e" />
+              <g stroke="#5b6779" stroke-width="3">
+                <path d="M-72 -40v22M-32 -40v22M8 -40v22M48 -40v22" />
+              </g>
+              <rect x="60" y="-58" width="14" height="116" rx="5" fill="#8b95a7" />
+              <rect x="74" y="-9" width="72" height="18" fill="#aeb9c6" />
+              <rect x="146" y="-34" width="16" height="68" rx="6" fill="#8b95a7" />
+              <text x="-168" y="11" text-anchor="middle" font-size="30" font-weight="900" letter-spacing="3" fill="#ffffff">HPV</text>
+            </g>
+
+            <!-- 疫苗瓶 -->
+            <g>
+              <rect x="952" y="300" width="104" height="34" rx="6" fill="#8b95a7" />
+              <rect x="968" y="334" width="72" height="22" fill="#39455c" />
+              <path d="M940 356 h128 v118 a14 14 0 0 1 -14 14 h-100 a14 14 0 0 1 -14 -14 z" fill="#1d2735" stroke="#4a556c" stroke-width="3" />
+              <path d="M940 448 h128 v26 a14 14 0 0 1 -14 14 h-100 a14 14 0 0 1 -14 -14 z" fill="#c8102e" opacity="0.85" />
+              <rect x="956" y="372" width="96" height="66" fill="#f6f1e3" />
+              <text x="1004" y="402" text-anchor="middle" font-size="27" font-weight="900" letter-spacing="2" fill="#171717">HPV</text>
+              <text x="1004" y="429" text-anchor="middle" font-size="21" font-weight="800" fill="#c8102e">九价疫苗</text>
+            </g>
+
+            <!-- 地上的书包 -->
+            <g>
+              <ellipse cx="822" cy="512" rx="86" ry="12" fill="#000000" opacity="0.45" />
+              <path d="M786 512 v-52 a36 36 0 0 1 72 0 v52 z" fill="#b8862b" />
+              <path d="M786 478 a36 30 0 0 1 72 0 z" fill="#8f651d" />
+              <rect x="800" y="476" width="44" height="30" rx="7" fill="#6e4f16" />
+              <path d="M806 444 a16 14 0 0 1 32 0" fill="none" stroke="#8f651d" stroke-width="7" />
+              <rect x="866" y="492" width="58" height="12" rx="3" transform="rotate(-7 895 498)" fill="#f2ead8" />
+              <rect x="866" y="492" width="58" height="5" rx="2" transform="rotate(-7 895 498)" fill="#c8102e" />
+            </g>
+          </svg>
+        </div>
+        <figcaption>
+          <span>签字拒绝之后，施压仍未停止：学校、拒绝接种书与疫苗注射器，隔着一个孩子对峙。</span>
+          <span class="tag">示意插画</span>
+        </figcaption>
+      </figure>
+
+      <h1>家长已签字拒绝，学校为何还逼初三女生打HPV疫苗</h1>
+
+      <p class="standfirst">家长已经签署拒绝接种书，学校仍然反复找孩子谈话施压，并称<strong>不接种HPV疫苗将无法参与校内其他活动</strong>。孩子受到惊吓，回家后哭泣。</p>
+
+      <div class="facts" aria-label="关键事实">
+        <div class="facts-head"><h2>关键事实</h2></div>
+        <div class="fact-grid">
+          <div class="fact-card">
+            <div class="fact-top">
+              <span class="fact-label"><span class="no">一</span>家长的决定</span>
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
+              </span>
+            </div>
+            <div class="fact-value">家长已<span class="red">签字拒绝</span></div>
+            <div class="fact-note">拒绝接种书已经签署，学校仍然反复找孩子谈话施压。</div>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-top">
+              <span class="fact-label"><span class="no">二</span>学校的条件</span>
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M5.6 5.6l12.8 12.8" /></svg>
+              </span>
+            </div>
+            <div class="fact-value">不打，<span class="red">不能参加活动</span></div>
+            <div class="fact-note">校方称不接种HPV疫苗将无法参与校内其他活动，孩子受到惊吓，回家后哭泣。</div>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-top">
+              <span class="fact-label"><span class="no">三</span>官方的定性</span>
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14" /><path d="M12 21v-8" /><path d="M6 13a6 6 0 0 1 12 0z" /><path d="M12 7V4" /><circle cx="12" cy="3" r="1" fill="currentColor" /></svg>
+              </span>
+            </div>
+            <div class="fact-value">教体局定性：<span class="red">“工作方法不当”</span></div>
+            <div class="fact-note">当地教体局把这件事定性为工作方法不当。</div>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-top">
+              <span class="fact-label"><span class="no">四</span>收费的九价</span>
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 2.6 21.4 11.4a2 2 0 0 1 0 2.8l-7.2 7.2a2 2 0 0 1-2.8 0L2.6 12.6A2 2 0 0 1 2 11.2V4a2 2 0 0 1 2-2h7.2a2 2 0 0 1 1.4.6Z" /><circle cx="7.5" cy="7.5" r="1.3" fill="currentColor" stroke="none" /></svg>
+              </span>
+            </div>
+            <div class="fact-value">九价每针<span class="red">1300余元</span></div>
+            <div class="fact-note">家长反映，学校后来推荐优惠后每针1300余元、第一针免费的九价疫苗，通常需要接种三针。</div>
+          </div>
+        </div>
+      </div>
+
+      <section aria-labelledby="s1">
+        <h2 id="s1"><span class="no">一</span>发生了什么</h2>
+        <p>安徽池州贵池区一名初三女生的家长向媒体反映，家长已经签署拒绝接种书，学校仍然反复找孩子谈话施压，并称不接种HPV疫苗将无法参与校内其他活动。孩子受到惊吓，回家后哭泣。</p>
+        <p>HPV疫苗已纳入国家免疫规划，适龄女孩可以免费接种。推广的初衷是降低宫颈癌发病风险，这一点没有争议。有争议的是方式：未成年人接种必须经过监护人同意，当地卫健委也明确表示，接种需要家长同意，并非必须接种。</p>
+      </section>
+
+      <section aria-labelledby="s2">
+        <h2 id="s2"><span class="no">二</span>官方怎么说</h2>
+        <div class="official">
+          <p class="who">当地教体局的定性</p>
+          <p class="quote">工作方法不当</p>
+        </div>
+        <p>当地教体局把这件事定性为工作方法不当。</p>
+        <p>家长还反映，学校先推荐免费疫苗，后来又推荐优惠后每针1300余元、第一针免费的九价疫苗。九价疫苗通常需要接种三针，后续费用并不低。这一说法如果属实，学校的积极就很难只用关心学生健康来解释。</p>
+      </section>
+
+      <section class="viewpoint" aria-labelledby="s3">
+        <h2 id="s3"><span class="no">三</span>本站的观点</h2>
+        <p><span class="key">家长签字拒绝之后，学校就没有资格再去说服孩子。</span>监护人的决定已经作出，学校绕过家长、直接对未成年人施压，这是把孩子当成完成指标的工具。</p>
+        <p><span class="key">“工作方法不当”是遮羞布。</span>方法不当是说话太重、流程太急；拿校内活动资格相要挟，是明知家长拒绝之后仍然施压，性质完全不同。定性越轻，追责越轻，这是地方处理舆情的惯用手法。</p>
+        <p><span class="key">考核和利益，至少占一样。</span>免费疫苗推不动，就换收费九价，第一针免费、后面收费，这不是防疫，是营销。学校扛不住接种率考核，或者抵不住回扣诱惑，最后买单的是一个初三女生。</p>
+        <p><span class="key">自愿的底线不能破。</span>疫苗再好，强迫就是强迫。今天能拿活动资格逼人打疫苗，明天就能拿其他资格逼人做其他事。知情、同意、自愿，少一个都不行。</p>
+      </section>
+
+      <footer>
+        来源：齐鲁晚报2026年12月25日评论<br />
+        <a href="https://mp.weixin.qq.com/s/9nfB7lCn589TtE9xnovS8w" target="_blank" rel="noopener noreferrer">https://mp.weixin.qq.com/s/9nfB7lCn589TtE9xnovS8w</a>
+        <div class="endmark" aria-hidden="true">■ ■ ■</div>
+      </footer>
+    </main>
+<!-- FLN-CARDS:START -->
+
+<style id="friend-links-cards">
+#friend-links{max-width:1000px;margin:36px auto 16px;padding-top:22px;border-top:1px solid #e2e8f0}
+#friend-links .fl-head{font-size:12px;letter-spacing:.18em;color:#64748b;margin:0 0 14px;font-weight:600}
+#friend-links .src-btn{display:inline-block;margin:0 0 14px;padding:7px 15px;border:1px solid #059669;border-radius:999px;background:#ecfdf5;color:#047857;font-size:12px;font-weight:600;text-decoration:none;transition:.18s}
+#friend-links .src-btn:hover{background:#d1fae5;transform:translateY(-1px)}
+/* 2026-12-18 站长指令：友链按主题分组、组内按仓库创建时间从旧到新。左侧 sticky 分类导航，右侧分组卡片；
+   保持单一 fl-grid 容器（校验断言依赖），分类标题用 grid-column:1/-1 跨整行分隔。 */
+#friend-links .fl-layout{display:grid;grid-template-columns:186px 1fr;gap:22px;align-items:start}
+#friend-links .fl-nav{position:sticky;top:14px;display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px}
+#friend-links .fl-nav b{font-size:11px;letter-spacing:.12em;color:#94a3b8;margin:2px 4px 6px;font-weight:600}
+#friend-links .fl-nav a{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;border-radius:8px;color:#475569;font-size:12px;font-weight:600;text-decoration:none;line-height:1.4;white-space:nowrap;transition:.15s}
+#friend-links .fl-nav a:hover{background:#f1f5f9;color:#0f766e}
+#friend-links .fl-nav a em{font-style:normal;font-size:11px;color:#94a3b8;background:#f8fafc;border-radius:999px;padding:1px 7px}
+#friend-links .fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+#friend-links .fl-cat{grid-column:1/-1;margin:16px 0 2px;padding:8px 12px;background:#f8fafc;border-left:3px solid #0f766e;border-radius:0 8px 8px 0;font-size:13px;font-weight:700;color:#0f766e;scroll-margin-top:14px}
+#friend-links .fl-cat:first-of-type{margin-top:0}
+#friend-links .fl-cat em{font-style:normal;color:#94a3b8;font-size:11px;font-weight:600;margin-left:6px}
+#friend-links .fl-cat:target{background:#ecfdf5;border-left-color:#059669}
+#friend-links .fl-card{display:block;padding:12px 14px;border:1px solid #e2e8f0;border-radius:10px;background:#fff;text-decoration:none;transition:.18s}
+#friend-links .fl-card:hover{border-color:#94a3b8;background:#f8fafc;transform:translateY(-1px)}
+#friend-links .fl-card b{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:#059669}
+#friend-links .fl-card span{display:block;font-size:11.5px;color:#64748b;line-height:1.6}
+@media(max-width:760px){#friend-links .fl-layout{grid-template-columns:1fr}#friend-links .fl-nav{position:static;flex-direction:row;flex-wrap:wrap;gap:6px}#friend-links .fl-nav b{width:100%;margin:0 0 2px}#friend-links .fl-nav a{padding:6px 10px}}
+@media(max-width:640px){#friend-links .fl-grid{grid-template-columns:1fr}}
+</style>
+<section id="friend-links">
+  <h3 class="fl-head" data-i18n="fl_head">友情链接</h3>
+  <a class="src-btn" href="https://github.com/dujeongil-galaxy/hpv-vaccine-school-pressure" target="_blank" rel="noopener" data-src-btn="1" data-i18n="fl_src">查看源码 ↗</a>
+  <div class="fl-layout">
+  <nav class="fl-nav">
+    <b data-i18n="fl_nav_label">按主题分类</b>
+    <a href="#fl-cat-tools"><span data-i18n="fl_cat_tools">教程 · 工具 · 理财</span> <em>7</em></a>
+    <a href="#fl-cat-safety"><span data-i18n="fl_cat_safety">安全 · 维权 · 应急</span> <em>6</em></a>
+    <a href="#fl-cat-society"><span data-i18n="fl_cat_society">社会事件 · 公共议题</span> <em>9</em></a>
+    <a href="#fl-cat-data"><span data-i18n="fl_cat_data">数据 · 观察 · 随笔</span> <em>6</em></a>
+    <a href="#fl-cat-home"><span>站点入口</span> <em>1</em></a>
+  </nav>
+
+  <div class="fl-grid">
+<h4 class="fl-cat" id="fl-cat-tools"><span data-i18n="fl_cat_tools">教程 · 工具 · 理财</span> <em>7 个站点 · 按建站时间从旧到新</em></h4>
+<a class="fl-card" href="https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md" target="_blank" rel="noopener"><b>投资理财五个公式笔记</b></a>
+<a class="fl-card" href="https://github.com/dujeongil-galaxy/git-github-tutorial" target="_blank" rel="noopener"><b>Git 与 GitHub 中文教程</b><span>—— 从底层讲透 Git 与 GitHub（四语）</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/" target="_blank" rel="noopener"><b>Visa / Mastercard 多币种余额账本</b><span>—— 手动余额与记账，支持 CNY，不绑卡不联网</span></a>
+<a class="fl-card" href="https://github.com/dujeongil-galaxy/android-daily-checkin-reminder" target="_blank" rel="noopener"><b>Android 每日打卡提醒</b><span>—— 应用打卡清单、今日待办、一键跳转与本地提醒</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/computer-network-beginner-guide/" target="_blank" rel="noopener"><b>计算机网络入门教程</b><span>—— 从 localhost:3000 讲透 IP、端口、DNS、TCP/HTTP 与 HTTPS</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/windows-install-principle/" target="_blank" rel="noopener"><b>Windows 安装原理</b><span>—— 重装系统时你不知道的那些事：固件、PE、分区表与文件系统一次讲透</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/hosts-file-explained/" target="_blank" rel="noopener"><b>hosts 文件科普</b><span>—— 位置、记录格式、解析顺序、常见玩法与安全边界</span></a>
+<h4 class="fl-cat" id="fl-cat-safety"><span data-i18n="fl_cat_safety">安全 · 维权 · 应急</span> <em>6 个站点 · 按建站时间从旧到新</em></h4>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape/" target="_blank" rel="noopener"><b>隧道火灾怎么逃生</b><span>—— 隧道起火自救指南：三秒决策 + 一分钟清单</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/" target="_blank" rel="noopener"><b>隧道 · 九十秒</b><span>—— 隧道大巴起火逃生决策模拟，90 秒硬死线，四语</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/12321-complaint-guide/" target="_blank" rel="noopener"><b>12321 投诉骚扰电话指南</b><span>—— 骚扰电话举报全流程与填表要点</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/" target="_blank" rel="noopener"><b>南京 2·23 高层火灾复盘</b><span>—— 34 层高楼电动车火灾、烟囱效应与责任链</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/" target="_blank" rel="noopener"><b>车主年检维权指南</b><span>—— 暴力年检现场处置、证据固定与投诉渠道</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/phone-stolen-emergency-guide/" target="_blank" rel="noopener"><b>手机被盗应急指南</b><span>—— 手机丢失后的挂失、冻结与止损全流程</span></a>
+<h4 class="fl-cat" id="fl-cat-society"><span data-i18n="fl_cat_society">社会事件 · 公共议题</span> <em>9 个站点 · 按建站时间从旧到新</em></h4>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/putian-hospital-list/" target="_blank" rel="noopener"><b>莆田系医院名单查询</b><span>—— 公开数据整理的莆田系医院名单</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/jp-attacks/" target="_blank" rel="noopener"><b>两起恶性事件记录</b><span>—— 东京推人、深圳刺童两起事件的公开记录</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/internet-addiction-camps/" target="_blank" rel="noopener"><b>戒网瘾学校之后</b><span>—— 2016 肇东弑母案记录与时间线</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/" target="_blank" rel="noopener"><b>师生冲突对比</b><span>—— 两类师生冲突事件的事实对比、责任定性与站长观点</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/" target="_blank" rel="noopener"><b>家庭教育 · Switch 退货话题讨论</b><span>—— 攒钱买主机被退的亲子与游戏观讨论</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/daughter-brave-over-docile/" target="_blank" rel="noopener"><b>家庭教育 · 女儿勇敢自信话题</b><span>—— 比起懂事更希望她敢说不、敢争取、敢试错</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/jishou-defense-case/" target="_blank" rel="noopener"><b>吉首校园正当防卫案</b><span>—— 初二学生遭 15 人围堵霸凌后持刀反击，羁押 336 天、无罪宣判</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/doctor-and-the-accused/" target="_blank" rel="noopener"><b>医生该救谁</b><span>—— 失去女儿的母亲与命悬一线的嫌疑人，四角度伦理辨析</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/docile-kid-loses-out/" target="_blank" rel="noopener"><b>家庭教育 · 懂事孩子吃亏话题</b><span>—— 越懂事的孩子越容易吃亏，家长该重视的信号与底气练习</span></a>
+<h4 class="fl-cat" id="fl-cat-data"><span data-i18n="fl_cat_data">数据 · 观察 · 随笔</span> <em>6 个站点 · 按建站时间从旧到新</em></h4>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/etc-fee-comparison/" target="_blank" rel="noopener"><b>车载 ETC 与 NOA 收费对比</b><span>—— 各车企 ETC 与智驾订阅收费对比</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/shuangxiugou/" target="_blank" rel="noopener"><b>双休购 ShuangxiuGo</b><span>—— 各行业双休公司名录与品牌评级</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/dating-data-factcheck/" target="_blank" rel="noopener"><b>婚恋数据溯源核查</b><span>—— 婚恋数据核查与防骗指南</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/why-i-like-korea/" target="_blank" rel="noopener"><b>哈韩的一个理由</b><span>—— 关于猫、善意与清醒的喜欢</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/chengdu-metro-16-years/" target="_blank" rel="noopener"><b>成都地铁 16 年</b><span>—— 从 1 条线到 758 公里的线网生长可视化</span></a>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/vocational-student-rights/" target="_blank" rel="noopener"><b>职业学校学生权益保护指南</b><span>—— 职业学校学生权益保护指南：毕业证、实习、校园管理、投诉与依法维权。</span></a>
+<h4 class="fl-cat" id="fl-cat-home">站点入口 <em>1 个站点</em></h4>
+<a class="fl-card" href="https://dujeongil-galaxy.github.io/" target="_blank" rel="noopener"><b>站点首页</b><span>—— 同一账号下所有项目的入口</span></a>
+  </div>
+  </div>
+</section>
+<!-- FLN-CARDS:END -->
+<!-- 本站深色模式适配：友链块固有色为浅色主题，这里只覆盖配色，不改结构 -->
+<style id="friend-links-dark-adapt">
+@media (prefers-color-scheme: dark){
+  #friend-links{border-top-color:#2f3a47}
+  #friend-links .fl-head{color:#93a3b5}
+  #friend-links .fl-nav a{color:#9fb0c0}
+  #friend-links .fl-card{background:#161c24;border-color:#2f3a47;color:#e6edf3}
+  #friend-links .fl-card:hover{border-color:#4a5a6d;background:#1b232d}
+  #friend-links .fl-card b{color:#e6edf3}
+  #friend-links .fl-card span{color:#9fb0c0}
+}
+</style>
+
+  </body>
+</html>
