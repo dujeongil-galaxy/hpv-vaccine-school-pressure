@@ -81,7 +81,6 @@ node scripts/test-all.mjs           # 全量：以上全部 + 故障注入
 - [家庭教育 · 懂事孩子吃亏话题](https://dujeongil-galaxy.github.io/docile-kid-loses-out/)
 - [深圳“网约车拒绝逆行”争议： 交警核查后的后续](https://dujeongil-galaxy.github.io/shenzhen-wrong-way-case/)
 - [宗教治国与女性地位](https://dujeongil-galaxy.github.io/theocracy-and-women/)
-- [致 你](https://dujeongil-galaxy.github.io/workbuddy-to-you-2026/)
 - [05后女生的隐私与消费观](https://dujeongil-galaxy.github.io/privacy-and-consumption/)
 
 ### 数据 · 观察 · 随笔
